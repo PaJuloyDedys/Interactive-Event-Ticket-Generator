@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <link rel="stylesheet" href="styles/general.css" />
+    <link rel="stylesheet" href="styles/queries.css" />
+
+    <title>Frontend Mentor | Conference ticket generator</title>
+  </head>
+  <body>
+    <div class="pattern-circle-div">
+      <img
+        src="assets/images/pattern-circle.svg"
+        class="pattern-circle"
+        style="pointer-events: none"
+      />
+    </div>
+    <div class="pattern-squiggly-line-top">
+      <img src="assets/images/pattern-squiggly-line-top.svg" />
+    </div>
+    <img
+      src="assets/images/pattern-lines.svg"
+      class="pattern-lines"
+      style="pointer-events: none"
+    />
+    <div class="logo">
+      <img src="assets/images/logo-full.svg" style="pointer-events: none" />
+    </div>
+    <div class="pattern-squiggly-line-bottom-desktop">
+      <img
+        src="assets/images/pattern-squiggly-line-bottom-desktop.svg"
+        style="pointer-events: none"
+      />
+    </div>
+
+    <div class="header">
+      <h1 class="header-jorney">
+        Your Journey to Coding Conf 2025 Starts Here!
+      </h1>
+    </div>
+    <h2 class="header-secure">
+      Secure your spot at next year's biggest coding conference.
+    </h2>
+    <!-- Form starts -->
+    <div class="container">
+      <form id="myForm">
+        <label for="upload-avatar" class="label">Upload Avatar</label>
+        <div class="upload-avatar" id="drop-area">
+          <input
+            type="file"
+            id="upload-avatar"
+            name="upload-avatar"
+            class="hidden"
+          />
+          <img src="assets/images/icon-upload.svg" />
+          <p>Drag and drop or click to upload</p>
+        </div>
+        <div class="note">
+          <img src="assets/images/icon-info.svg" />
+          <p>Upload your photo (JPG or PNG, max size: 500KB).</p>
+        </div>
+        <div id="upload-error" style="color: red"></div>
+
+        <label for="name" class="label">For Name</label>
+        <input type="text" id="name" name="name" class="input" value="" />
+        <div id="name-error" style="color: red" class="error-message"></div>
+
+        <label for="email" class="label" class="error-message"
+          >Email Address</label
+        >
+        <input
+          type="email"
+          id="email"
+          name="email"
+          class="input"
+          placeholder="example@email.com"
+        />
+        <div id="email-error" style="color: red" class="error-message"></div>
+
+        <label for="github" class="label">GitHub Username</label>
+        <input
+          type="text"
+          id="github"
+          name="github"
+          class="input"
+          placeholder="@yourusername"
+        />
+        <div id="github-error" style="color: red" class="error-message"></div>
+        <button class="btn">Generate My Ticket</button>
+      </form>
+    </div>
+
+    <img
+      src="assets/images/pattern-ticket.svg"
+      alt="ticket"
+      class="ticket-img hidden"
+    />
+
+    <div class="ticket-overlay hidden">
+      <img class="event-logo" src="assets/images/logo-full.svg" />
+      <p class="event-date">Jan 31, 2025 / Austin, TX</p>
+      <div class="event-div">
+        <img class="img-ticket" src="assets/images/image-avatar.jpg" />
+        <p class="attendee-name">Jonatan Kristof</p>
+        <div class="attendee-handle">
+          <img class="img-github" src="assets/images/icon-github.svg" />
+          <p>@fsdfsdf</p>
+        </div>
+        <p class="ticket-number">#01609</p>
+      </div>
+    </div>
+
+    <div class="attribution">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+      Coded by <a href="https://github.com/PaJuloyDedys">M_Oksentiuk</a>.
+    </div>
+    <script src="script/upload-file.js"></script>
+    <script src="script/script.js"></script>
+  </body>
+</html>

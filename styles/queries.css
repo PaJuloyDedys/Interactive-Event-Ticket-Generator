@@ -1,0 +1,143 @@
+.logo {
+  display: flex;
+  justify-self: center;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
+
+.attribution {
+  font-size: 1.2rem;
+  text-align: center;
+  width: 100vw;
+  position: fixed;
+  bottom: 0;
+  z-index: -1;
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
+
+/* Img in background */
+
+.pattern-lines {
+  position: absolute;
+  transform: translateY(-3rem);
+  /* z-index: 0; */
+}
+.pattern-circle {
+  position: absolute;
+  transform: translateY(-12rem);
+  /* transform: translateX(2rem); */
+}
+.pattern-circle-div {
+  transform: translateX(2rem);
+}
+.pattern-squiggly-line-top img {
+  position: absolute;
+  right: 0;
+  transform: translateY(4rem);
+}
+.pattern-squiggly-line-top {
+  transform: translateX(2rem);
+}
+
+.pattern-squiggly-line-bottom-desktop img {
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+.pattern-squiggly-line-bottom-desktop {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  transform: translateY(-30rem);
+}
+
+/* Main part */
+
+.header {
+  /* width: 100vh; */
+  display: flex;
+  justify-self: center;
+  width: 100vh;
+  margin-top: 4rem;
+}
+
+h1 {
+  font-size: 5rem;
+  font-weight: 800;
+  text-align: center;
+  color: hsl(0, 0%, 100%);
+}
+
+h2 {
+  font-size: 2rem;
+  font-weight: 300;
+  text-align: center;
+  margin-top: 1.5rem;
+}
+
+/* Form */
+
+/* UPLOADING PHOTO */
+
+.upload-avatar {
+  /* display: flex; */
+  /* justify-content: center; */
+  border: 2px hsla(0, 0%, 100%, 0.271) dashed;
+  /* width: 70vh; */
+  padding: 2rem;
+  height: auto;
+  border-radius: 1rem;
+  background-color: hsla(245, 19%, 35%, 0.397);
+  backdrop-filter: blur(2px);
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.upload-avatar img {
+  width: 5rem;
+  border: 1px solid hsla(0, 0%, 60%, 0.318);
+  border-radius: 1rem;
+  /* background-color: hsla(246, 15%, 58%, 0.277); */
+  backdrop-filter: blur(1px);
+  padding: 7px;
+  margin: 0 auto;
+}
+
+.upload-avatar p {
+  /* display: inline-block; */
+  font-size: 1.7rem;
+  font-weight: 300;
+  margin: 1rem;
+  padding-top: 1rem;
+  margin-left: 4rem;
+  margin-right: 4rem;
+  margin-bottom: 0;
+  text-align: center;
+}
+
+.note {
+  display: flex;
+  justify-content: left;
+  gap: 1rem;
+  margin-top: 1rem;
+  margin-bottom: 2rem;
+}
+
+.note p {
+  font-size: 1.2rem;
+  font-weight: 300;
+  color: hsl(0, 0%, 100%);
+}
+
+.note img {
+  width: 1.5rem;
+}
+
+.upload-avatar.dragover {
+  border-color: #ff7f50;
+  background-color: hsla(245, 19%, 45%, 0.5);
+}

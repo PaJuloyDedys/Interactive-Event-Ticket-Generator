@@ -1,0 +1,198 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-family: "Inconsolata", monospace;
+  font-size: 2rem;
+  background-image: url(../assets/images/background-desktop.png);
+  color: hsl(0, 0%, 100%);
+  position: relative;
+  overflow-x: hidden;
+  z-index: 1;
+  position: relative;
+}
+
+.container {
+  width: 50rem;
+  padding: 2rem;
+  margin-top: 3rem;
+  justify-self: center;
+}
+
+.label {
+  display: inline-block;
+  font-size: 1.9rem;
+  font-weight: 500;
+  color: hsl(0, 0%, 100%);
+  margin-bottom: 1.2rem;
+}
+
+.input {
+  width: 46rem;
+  background-color: hsla(245, 19%, 35%, 0.397);
+  backdrop-filter: blur(2px);
+  border: none;
+  border: 1px hsla(0, 0%, 100%, 0.375) solid;
+  border-radius: 1rem;
+  padding: 2rem;
+  margin-bottom: 2.5rem;
+  font-size: 1.8rem;
+  font-weight: 200;
+  letter-spacing: 1px;
+  font-family: inherit;
+  color: hsl(0, 0%, 100%);
+}
+
+.btn {
+  width: 46rem;
+  background-color: hsl(7, 88%, 67%);
+  color: hsl(248, 70%, 10%);
+  border: none;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  margin-top: 1.2rem;
+  font-size: 1.8rem;
+  font-family: inherit;
+  font-weight: 800;
+  transition: all 0.3s;
+  cursor: pointer;
+  z-index: 5;
+  /* background-color: none; */
+  pointer-events: all;
+}
+
+.btn:hover {
+  background-color: hsl(7, 71%, 60%);
+  transform: translateY(-0.1rem);
+}
+
+.myForm {
+  z-index: 10;
+}
+
+.error-message {
+  font-size: 1.6rem;
+  font-weight: 400;
+  font-family: inherit;
+  transform: translateY(-2rem);
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, hsl(7, 86%, 67%), hsl(0, 0%, 100%));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.red-text {
+  color: hsl(7, 88%, 67%);
+}
+
+.header-secure {
+  text-align: center;
+  justify-self: center;
+  width: 40rem;
+  height: auto;
+  margin-top: 3rem;
+  /* letter-spacing: 1px; */
+  line-height: 2.5rem;
+}
+
+/* .ticket {
+  display: block;
+  margin: auto;
+}
+
+.ticket {
+  position: relative;
+  display: inline-block;
+} */
+
+.ticket-img {
+  display: block;
+  /* width: 100%; */
+  position: absolute;
+  width: 44rem;
+  /* justify-self: center;
+  position: center; */
+  left: 52rem;
+}
+
+.event-logo {
+  position: relative;
+  top: 2rem;
+  left: 2rem;
+}
+
+.event-name {
+  /* position: relative; */
+
+  /* bottom:auto */
+  font-size: 24px;
+  font-weight: bold;
+  display: inline;
+}
+
+.event-date {
+  position: relative;
+  top: 2.5rem;
+  left: 7rem;
+  font-size: 1.6rem;
+  font-weight: 300;
+}
+
+.img-ticket {
+  width: 6rem;
+  position: relative;
+  display: block;
+  top: 8.5rem;
+  left: 1rem;
+}
+
+.attendee-name {
+  position: relative;
+  font-size: 20px;
+  font-weight: bold;
+  top: 3rem;
+  left: 8rem;
+}
+
+.attendee-handle {
+  position: relative;
+  font-size: 16px;
+  opacity: 0.8;
+  top: 4rem;
+  left: 8rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 9rem;
+}
+
+.img-github {
+  width: 2rem;
+}
+
+.ticket-number {
+  position: relative;
+  bottom: 10.5rem;
+  left: 38rem;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+}
+
+.ticket-overlay {
+  /* justify-self: center; */
+  position: relative;
+  left: 52rem;
+}
+
+.hidden {
+  display: none;
+}
